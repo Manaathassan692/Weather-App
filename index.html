@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ProWeather — Global Weather</title>
+  <link rel="stylesheet" href="indeex.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">☀️</div>
+        <div>
+          <h1>ProWeather</h1>
+          <p>Global — search cities & countries</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="search-wrap">
+          <input id="searchInput" type="text" placeholder="Search city or country (e.g. Mogadishu, Somalia)" autocomplete="off" />
+          <ul id="suggestions" class="suggestions"></ul>
+        </div>
+
+        <div class="row">
+          <button id="searchBtn" class="btn">Search</button>
+          <button id="toggleTheme" class="btn outline">Dark</button>
+        </div>
+
+        <div class="favorites">
+          <h4>Favorites</h4>
+          <ul id="favList" class="fav-list"></ul>
+        </div>
+
+        <p class="note">Add favorites with the ♥ icon. API key in <code>script.js</code>.</p>
+      </div>
+
+      <footer class="sidebar-footer">
+        <small>Made with ♥ — manaat hassan</small>
+      </footer>
+    </aside>
+
+    <main class="main">
+      <header class="hero" id="hero">
+        <div class="top">
+          <div class="left">
+            <div class="place">
+              <img id="flag" class="flag" src="" alt="" />
+              <div>
+                <h2 id="city">—</h2>
+                <p id="desc">Search a city or country to show weather</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="right">
+            <div class="tempbox">
+              <div id="temp" class="temp">--°C</div>
+              <div id="icon" class="wicon">☁️</div>
+            </div>
+            <button id="favBtn" class="fav" title="Add to favorites">♡</button>
+          </div>
+        </div>
+
+        <div class="meta">
+          <div>Humidity: <span id="humidity">--</span>%</div>
+          <div>Wind: <span id="wind">--</span> m/s</div>
+          <div>Feels like: <span id="feels">--</span>°C</div>
+        </div>
+      </header>
+
+      <section class="forecast" id="forecast">
+        <!-- forecast cards -->
+      </section>
+
+      <section class="extra" id="extra"></section>
+    </main>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
